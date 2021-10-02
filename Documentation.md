@@ -11,12 +11,12 @@ Provide minimal, yet robust setup for Discord bot hosting.
     dscord.load('system') # Pre-load extension
     dscord.run(TOKEN)
 
-### `dscord.load(name: str, package='dscord.ext': str) -> None`
+### `load(name: str, package='dscord.ext': str) -> None`
 
 Loads `discord.py` extensions from local libraries/modules. 
 
 [`importlib.import_module(name, package)`](https://docs.python.org/3/library/importlib.html#importlib.import_module) equivalent, except that **relative import are handled automatically** (eg. `dscord.load('bar', 'foo')` imports `foo.bar`).
 
-### `dscord.run(token: str) -> None`
+### `run(token: str) -> None`
 
 [`discord.Client.run()`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
