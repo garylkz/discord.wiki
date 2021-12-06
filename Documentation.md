@@ -15,7 +15,7 @@ Provide minimal, yet robust setup for Discord bot hosting.
 
 Loads `discord.ext` based extensions from local libraries/modules. 
 
-[`importlib.import_module(name, package)`](https://docs.python.org/3/library/importlib.html#importlib.import_module) equivalent, except that **relative import are handled automatically** (eg. `blurpo.load('bar', 'foo')` imports `foo.bar`).
+[`importlib.import_module(name, package)`](https://docs.python.org/3/library/importlib.html#importlib.import_module) equivalent (eg. `blurpo.load('bar', 'foo')` imports `foo.bar`).
 
 ### `run(token: str) -> None`
 
