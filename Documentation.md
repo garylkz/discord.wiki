@@ -19,4 +19,4 @@ Loads `discord.ext` based extensions from local libraries/modules.
 
 ### `run(token: str) -> None`
 
-[`discord.Client.run()`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
+[`discord.Client.run(token)`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
