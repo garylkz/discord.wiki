@@ -22,8 +22,7 @@ Set bot prefix.
 
 Loads [Discord.py extensions](https://discordpy.readthedocs.io/en/stable/ext/commands/extensions.html#extensions) from relative path or installed packages. 
 
-`load_ext('foo.bar')` is roughly equivalent to [`load_extension('bar', package='foo')`](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html#discord.ext.commands.Bot.load_extension)
-
+> `load_ext('foo.bar')` is roughly equivalent to [`load_extension('bar', package='foo')`](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html#discord.ext.commands.Bot.load_extension)
 > `load_ext('foo')` will import `blurpo.ext.foo` instead
 
 ### `load_url(url: str) -> None`
