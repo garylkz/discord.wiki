@@ -28,7 +28,7 @@ Loads [Discord.py extensions](https://discordpy.readthedocs.io/en/stable/ext/com
 ### `load_remote(url: str) -> None`
 
 Loads Discord.py extensions by url.
-Downloaded extensions is located at `./exts/`.
+Downloaded extensions is located at `./mdl/`.
 
 ### `load_env(fn: str = '.env') -> None`
 
