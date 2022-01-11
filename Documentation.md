@@ -7,10 +7,16 @@ This section outlines the usage of modules of this library.
 Provide minimal, yet robust setup for Discord bot hosting.
 ~~But again, why you need a wrapper for a wrapper.~~
 
+main.py
+
     import blurpo
     blurpo.load_env()
     blurpo.load_local('blurpo.ext.code') # Loads built-in extensions
     blurpo.run()
+
+.env
+
+    TOKEN=[BOT TOKEN HERE]
 
 ### `prefix(d: str) -> None`
 
