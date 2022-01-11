@@ -8,8 +8,9 @@ Provide minimal, yet robust setup for Discord bot hosting.
 ~~But again, why you need a wrapper for a wrapper.~~
 
     import blurpo
+    blurpo.load_env()
     blurpo.load_local('blurpo.ext.code') # Loads built-in extensions
-    blurpo.run(TOKEN)
+    blurpo.run()
 
 ### `prefix(d: str) -> None`
 
