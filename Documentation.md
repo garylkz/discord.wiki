@@ -23,25 +23,25 @@ nexity.run()
 TOKEN=[BOT TOKEN HERE]
 ```
 
-### `prefix(d: str) -> None`
+### `prefix(d: str)`
 
 Set bot prefix.
 
-### `run() -> None`
+### `run()`
 
 [`discord.Client.run(os.environ['TOKEN'])`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
 
-### `load_local(ext: str) -> None`
+### `load_local(ext: str)`
 
 Loads [Discord.py extensions](https://discordpy.readthedocs.io/en/stable/ext/commands/extensions.html#extensions) from relative path or installed packages. 
 
 - `load_local('foo.bar')` is roughly equivalent to [`load_extension('.bar', package='foo')`](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html#discord.ext.commands.Bot.load_extension).
 
-### `load_remote(url: str) -> None`
+### `load_remote(url: str)`
 
 Loads Discord.py extensions by url.
 Downloaded extensions is located at `./mdl/`.
 
-### `load_env(fn: str = '.env') -> None`
+### `load_env(fn: str = '.env')`
 
 Updates environment variables from relative path.
