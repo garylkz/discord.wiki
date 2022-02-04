@@ -2,21 +2,26 @@
 
 This section outlines the usage of modules of this library.
 
-## blurpo
+## nexity
 
 Provide minimal, yet robust setup for Discord bot hosting.
 ~~But again, why you need a wrapper for a wrapper.~~
 
 `main.py`
 
-    import blurpo
-    blurpo.load_env()
-    blurpo.load_local('blurpo.ext.code') # Loads built-in extensions
-    blurpo.run()
+```py
+import nexity
+
+nexity.load_env()
+nexity.load_local('nexity.ext.code') # Loads built-in extensions
+nexity.run()
+```
 
 `.env`
 
-    TOKEN=[BOT TOKEN HERE]
+```bash
+TOKEN=[BOT TOKEN HERE]
+```
 
 ### `prefix(d: str) -> None`
 
