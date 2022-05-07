@@ -27,9 +27,11 @@ TOKEN=[BOT TOKEN HERE]
 
 Set bot prefix.
 
-### `run()`
+### `run(token: str = None)`
 
-[`discord.Client.run(os.environ['TOKEN'])`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
+If `token` is `None`, it will uses `os.environ['TOKEN']` instead.
+
+[`discord.Client.run(token)`](https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.run) equivalent, obviously.
 
 ### `load_local(ext: str)`
 
